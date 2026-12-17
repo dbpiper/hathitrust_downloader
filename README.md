@@ -1,5 +1,17 @@
 # HathiTrust Downloader
 
+> [!WARNING]
+> **This project no longer works and is not maintained (December 2026).**
+>
+> HathiTrust's reader and download endpoints now sit behind a Cloudflare check that requires a person to tick "Verify you are human". Automated clients, including this script and headless browsers, receive `HTTP 403`, so this tool can no longer download pages. HathiTrust also states that web scraping violates its terms of use, and its access policy limits non-members to downloading Google-digitized public-domain books one page at a time.
+>
+> **Use HathiTrust's official options instead** ([How to Search & Access](https://www.hathitrust.org/the-collection/search-access/)):
+> - **Public-domain books not digitized by Google:** anyone can download the full PDF from the book's page.
+> - **Public-domain books digitized by Google:** a full PDF is available when you log in through a [member library](https://www.hathitrust.org/member-libraries/); otherwise download one page at a time.
+> - **Bulk text for research:** HathiTrust provides public-domain OCR text by request through its [Research Datasets](https://www.hathitrust.org/member-libraries/resources-for-librarians/data-resources/research-datasets/) program, which requires a research proposal and a signed agreement.
+>
+> The rest of this README describes how the tool used to work.
+
 Download books from HathiTrust Digital Library as PDF files.
 
 **MAKE SURE YOU ARE COMPLYING WITH COPYRIGHT**
